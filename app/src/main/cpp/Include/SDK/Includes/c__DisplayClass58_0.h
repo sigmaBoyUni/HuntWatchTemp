@@ -1,0 +1,44 @@
+#pragma once
+#include <BNMIncludes.hpp>
+
+namespace GlobalNamespace {
+	class $$c__DisplayClass58_0 : public BNM::IL2CPP::Il2CppObject
+	{
+		public:
+		static BNM::Class StaticClass() {
+			return BNM::Class("", "<>c__DisplayClass58_0", BNM::Image("Meta.WitAi.dll"));
+		}
+		
+		/* @brief Orig Type: Meta.WitAi.VoiceService */
+		template <typename T = BNM::IL2CPP::Il2CppObject*> T $$4__this() {
+			static BNM::Field<T> __bnm__field__ = StaticClass().GetField("$$4__this");
+			__bnm__field__.SetInstance((BNM::IL2CPP::Il2CppObject*)this);
+			return __bnm__field__();
+		}
+		/* @param value Orig Type: Meta.WitAi.VoiceService */
+		void set_$$4__this(BNM::IL2CPP::Il2CppObject* value) {
+			static BNM::Field<BNM::IL2CPP::Il2CppObject*> __bnm__field__ = StaticClass().GetField("$$4__this");
+			__bnm__field__.SetInstance((BNM::IL2CPP::Il2CppObject*)this);
+			__bnm__field__.Set(value);
+		}
+		/* @brief Orig Type: Meta.WitAi.Requests.VoiceServiceRequest */
+		template <typename T = BNM::IL2CPP::Il2CppObject*> T audioRequest() {
+			static BNM::Field<T> __bnm__field__ = StaticClass().GetField("audioRequest");
+			__bnm__field__.SetInstance((BNM::IL2CPP::Il2CppObject*)this);
+			return __bnm__field__();
+		}
+		/* @param value Orig Type: Meta.WitAi.Requests.VoiceServiceRequest */
+		void set_audioRequest(BNM::IL2CPP::Il2CppObject* value) {
+			static BNM::Field<BNM::IL2CPP::Il2CppObject*> __bnm__field__ = StaticClass().GetField("audioRequest");
+			__bnm__field__.SetInstance((BNM::IL2CPP::Il2CppObject*)this);
+			__bnm__field__.Set(value);
+		}
+		
+		/* @brief Orig Type: System.Void */
+		template <typename T = void> T OnAudioRequestCreatedb__0(BNM::IL2CPP::Il2CppObject* response) {
+			static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("<OnAudioRequestCreated>b__0", 1);
+			return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this](response);
+		}
+		
+	};
+}

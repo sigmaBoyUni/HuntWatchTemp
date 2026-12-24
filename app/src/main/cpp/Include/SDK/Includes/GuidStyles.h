@@ -1,0 +1,38 @@
+#pragma once
+#include <BNMIncludes.hpp>
+
+#undef None
+#undef AllowParenthesis
+#undef AllowBraces
+#undef AllowDashes
+#undef AllowHexPrefix
+#undef RequireParenthesis
+#undef RequireBraces
+#undef RequireDashes
+#undef RequireHexPrefix
+#undef HexFormat
+#undef NumberFormat
+#undef DigitFormat
+#undef BraceFormat
+#undef ParenthesisFormat
+#undef Any
+namespace GlobalNamespace {
+	enum class GuidStyles : int
+	{
+		None = 0,
+		AllowParenthesis = 1,
+		AllowBraces = 2,
+		AllowDashes = 4,
+		AllowHexPrefix = 8,
+		RequireParenthesis = 16,
+		RequireBraces = 32,
+		RequireDashes = 64,
+		RequireHexPrefix = 128,
+		HexFormat = 160,
+		NumberFormat = 0,
+		DigitFormat = 64,
+		BraceFormat = 96,
+		ParenthesisFormat = 80,
+		Any = 15
+	};
+}

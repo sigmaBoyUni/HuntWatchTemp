@@ -1,0 +1,27 @@
+#pragma once
+#include <BNMIncludes.hpp>
+
+namespace GlobalNamespace {
+	class CoroutineResult : public BNM::IL2CPP::Il2CppObject
+	{
+		public:
+		static BNM::Class StaticClass() {
+			return BNM::Class("", "CoroutineResult", BNM::Image("MeshBakerCore.dll"));
+		}
+		
+		/* @brief Orig Type: System.Boolean */
+		template <typename T = bool> T isComplete() {
+			static BNM::Field<T> __bnm__field__ = StaticClass().GetField("isComplete");
+			__bnm__field__.SetInstance((BNM::IL2CPP::Il2CppObject*)this);
+			return __bnm__field__();
+		}
+		/* @param value Orig Type: System.Boolean */
+		void set_isComplete(bool value) {
+			static BNM::Field<bool> __bnm__field__ = StaticClass().GetField("isComplete");
+			__bnm__field__.SetInstance((BNM::IL2CPP::Il2CppObject*)this);
+			__bnm__field__.Set(value);
+		}
+		
+		
+	};
+}

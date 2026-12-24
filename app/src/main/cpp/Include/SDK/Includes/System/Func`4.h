@@ -1,0 +1,20 @@
+#pragma once
+#include <BNMIncludes.hpp>
+
+namespace System {
+	class Func$4 : public BNM::IL2CPP::Il2CppObject
+	{
+		public:
+		static BNM::Class StaticClass() {
+			return BNM::Class("System", "Func`4", BNM::Image("mscorlib.dll"));
+		}
+		
+		
+		/* @brief Orig Type: TResult */
+		template <typename T = void*> T Invoke(void* arg1, void* arg2, void* arg3) {
+			static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("Invoke", 3);
+			return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this](arg1, arg2, arg3);
+		}
+		
+	};
+}

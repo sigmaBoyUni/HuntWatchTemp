@@ -1,0 +1,37 @@
+#pragma once
+#include <BNMIncludes.hpp>
+
+namespace System {
+	namespace ComponentModel {
+		class UInt32Converter : public BNM::IL2CPP::Il2CppObject
+		{
+			public:
+			static BNM::Class StaticClass() {
+				return BNM::Class("System.ComponentModel", "UInt32Converter", BNM::Image("System.dll"));
+			}
+			
+			
+			/* @brief Orig Type: System.Type */
+			template <typename T = BNM::MonoType*> T get_TargetType() {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("get_TargetType", 0);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this]();
+			}
+			/* @brief Orig Type: System.Object */
+			template <typename T = BNM::IL2CPP::Il2CppObject*> T FromString(BNM::Structures::Mono::String* $value, int radix) {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("FromString", 2);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this]($value, radix);
+			}
+			/* @brief Orig Type: System.Object */
+			template <typename T = BNM::IL2CPP::Il2CppObject*> T FromString_1(BNM::Structures::Mono::String* $value, BNM::IL2CPP::Il2CppObject* formatInfo) {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("FromString", 2);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this]($value, formatInfo);
+			}
+			/* @brief Orig Type: System.String */
+			template <typename T = BNM::Structures::Mono::String*> T ToString(BNM::IL2CPP::Il2CppObject* $value, BNM::IL2CPP::Il2CppObject* formatInfo) {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("ToString", 2);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this]($value, formatInfo);
+			}
+			
+		};
+	}
+}

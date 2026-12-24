@@ -1,0 +1,19 @@
+#pragma once
+#include <BNMIncludes.hpp>
+
+namespace UnityEngine {
+	namespace Animations {
+		namespace Rigging {
+			class TwistChainConstraint : public BNM::IL2CPP::Il2CppObject
+			{
+				public:
+				static BNM::Class StaticClass() {
+					return BNM::Class("UnityEngine.Animations.Rigging", "TwistChainConstraint", BNM::Image("Unity.Animation.Rigging.dll"));
+				}
+				
+				
+				
+			};
+		}
+	}
+}

@@ -1,0 +1,19 @@
+#pragma once
+#include <BNMIncludes.hpp>
+
+namespace System {
+	namespace Runtime {
+		namespace ConstrainedExecution {
+			class PrePrepareMethodAttribute : public BNM::IL2CPP::Il2CppObject
+			{
+				public:
+				static BNM::Class StaticClass() {
+					return BNM::Class("System.Runtime.ConstrainedExecution", "PrePrepareMethodAttribute", BNM::Image("mscorlib.dll"));
+				}
+				
+				
+				
+			};
+		}
+	}
+}

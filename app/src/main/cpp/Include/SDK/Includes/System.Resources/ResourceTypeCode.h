@@ -1,0 +1,52 @@
+#pragma once
+#include <BNMIncludes.hpp>
+
+#undef Null
+#undef String
+#undef Boolean
+#undef Char
+#undef Byte
+#undef SByte
+#undef Int16
+#undef UInt16
+#undef Int32
+#undef UInt32
+#undef Int64
+#undef UInt64
+#undef Single
+#undef Double
+#undef Decimal
+#undef DateTime
+#undef TimeSpan
+#undef LastPrimitive
+#undef ByteArray
+#undef Stream
+#undef StartOfUserTypes
+namespace System {
+	namespace Resources {
+		enum class ResourceTypeCode : int
+		{
+			Null = 0,
+			String = 1,
+			Boolean = 2,
+			Char = 3,
+			Byte = 4,
+			SByte = 5,
+			Int16 = 6,
+			UInt16 = 7,
+			Int32 = 8,
+			UInt32 = 9,
+			Int64 = 10,
+			UInt64 = 11,
+			Single = 12,
+			Double = 13,
+			Decimal = 14,
+			DateTime = 15,
+			TimeSpan = 16,
+			LastPrimitive = 16,
+			ByteArray = 32,
+			Stream = 33,
+			StartOfUserTypes = 64
+		};
+	}
+}

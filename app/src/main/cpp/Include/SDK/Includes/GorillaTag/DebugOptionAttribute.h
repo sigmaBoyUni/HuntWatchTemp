@@ -1,0 +1,15 @@
+#pragma once
+#include <BNMIncludes.hpp>
+
+namespace GorillaTag {
+	class DebugOptionAttribute : public BNM::IL2CPP::Il2CppObject
+	{
+		public:
+		static BNM::Class StaticClass() {
+			return BNM::Class("GorillaTag", "DebugOptionAttribute", BNM::Image("Assembly-CSharp.dll"));
+		}
+		
+		
+		
+	};
+}

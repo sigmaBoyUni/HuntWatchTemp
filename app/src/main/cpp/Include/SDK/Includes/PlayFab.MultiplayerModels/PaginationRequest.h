@@ -1,0 +1,41 @@
+#pragma once
+#include <BNMIncludes.hpp>
+
+namespace PlayFab {
+	namespace MultiplayerModels {
+		class PaginationRequest : public BNM::IL2CPP::Il2CppObject
+		{
+			public:
+			static BNM::Class StaticClass() {
+				return BNM::Class("PlayFab.MultiplayerModels", "PaginationRequest", BNM::Image("PlayFab.dll"));
+			}
+			
+			/* @brief Orig Type: System.String */
+			template <typename T = BNM::Structures::Mono::String*> T ContinuationToken() {
+				static BNM::Field<T> __bnm__field__ = StaticClass().GetField("ContinuationToken");
+				__bnm__field__.SetInstance((BNM::IL2CPP::Il2CppObject*)this);
+				return __bnm__field__();
+			}
+			/* @param value Orig Type: System.String */
+			void set_ContinuationToken(BNM::Structures::Mono::String* value) {
+				static BNM::Field<BNM::Structures::Mono::String*> __bnm__field__ = StaticClass().GetField("ContinuationToken");
+				__bnm__field__.SetInstance((BNM::IL2CPP::Il2CppObject*)this);
+				__bnm__field__.Set(value);
+			}
+			/* @brief Orig Type: System.Nullable`1<System.UInt32> */
+			template <typename T = void* /*GENERICTYPE*/> T PageSizeRequested() {
+				static BNM::Field<T> __bnm__field__ = StaticClass().GetField("PageSizeRequested");
+				__bnm__field__.SetInstance((BNM::IL2CPP::Il2CppObject*)this);
+				return __bnm__field__();
+			}
+			/* @param value Orig Type: System.Nullable`1<System.UInt32> */
+			void set_PageSizeRequested(void* /*GENERICTYPE*/ value) {
+				static BNM::Field<void* /*GENERICTYPE*/> __bnm__field__ = StaticClass().GetField("PageSizeRequested");
+				__bnm__field__.SetInstance((BNM::IL2CPP::Il2CppObject*)this);
+				__bnm__field__.Set(value);
+			}
+			
+			
+		};
+	}
+}

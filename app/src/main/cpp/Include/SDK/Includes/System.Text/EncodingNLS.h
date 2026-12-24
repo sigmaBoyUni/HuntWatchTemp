@@ -1,0 +1,82 @@
+#pragma once
+#include <BNMIncludes.hpp>
+
+namespace System {
+	namespace Text {
+		class EncodingNLS : public BNM::IL2CPP::Il2CppObject
+		{
+			public:
+			static BNM::Class StaticClass() {
+				return BNM::Class("System.Text", "EncodingNLS", BNM::Image("mscorlib.dll"));
+			}
+			
+			
+			/* @brief Orig Type: System.Int32 */
+			template <typename T = int> T GetByteCount(BNM::Structures::Mono::Array<BNM::IL2CPP::Il2CppObject*>* chars, int index, int count) {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("GetByteCount", 3);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this](chars, index, count);
+			}
+			/* @brief Orig Type: System.Int32 */
+			template <typename T = int> T GetByteCount_1(BNM::Structures::Mono::String* s) {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("GetByteCount", 1);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this](s);
+			}
+			/* @brief Orig Type: System.Int32 */
+			template <typename T = int> T GetByteCount_2(void* /*POINTER*/ chars, int count) {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("GetByteCount", 2);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this](chars, count);
+			}
+			/* @brief Orig Type: System.Int32 */
+			template <typename T = int> T GetBytes(BNM::Structures::Mono::String* s, int charIndex, int charCount, BNM::Structures::Mono::Array<BNM::IL2CPP::Il2CppObject*>* bytes, int byteIndex) {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("GetBytes", 5);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this](s, charIndex, charCount, bytes, byteIndex);
+			}
+			/* @brief Orig Type: System.Int32 */
+			template <typename T = int> T GetBytes_1(BNM::Structures::Mono::Array<BNM::IL2CPP::Il2CppObject*>* chars, int charIndex, int charCount, BNM::Structures::Mono::Array<BNM::IL2CPP::Il2CppObject*>* bytes, int byteIndex) {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("GetBytes", 5);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this](chars, charIndex, charCount, bytes, byteIndex);
+			}
+			/* @brief Orig Type: System.Int32 */
+			template <typename T = int> T GetBytes_2(void* /*POINTER*/ chars, int charCount, void* /*POINTER*/ bytes, int byteCount) {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("GetBytes", 4);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this](chars, charCount, bytes, byteCount);
+			}
+			/* @brief Orig Type: System.Int32 */
+			template <typename T = int> T GetCharCount(BNM::Structures::Mono::Array<BNM::IL2CPP::Il2CppObject*>* bytes, int index, int count) {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("GetCharCount", 3);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this](bytes, index, count);
+			}
+			/* @brief Orig Type: System.Int32 */
+			template <typename T = int> T GetCharCount_1(void* /*POINTER*/ bytes, int count) {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("GetCharCount", 2);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this](bytes, count);
+			}
+			/* @brief Orig Type: System.Int32 */
+			template <typename T = int> T GetChars(BNM::Structures::Mono::Array<BNM::IL2CPP::Il2CppObject*>* bytes, int byteIndex, int byteCount, BNM::Structures::Mono::Array<BNM::IL2CPP::Il2CppObject*>* chars, int charIndex) {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("GetChars", 5);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this](bytes, byteIndex, byteCount, chars, charIndex);
+			}
+			/* @brief Orig Type: System.Int32 */
+			template <typename T = int> T GetChars_1(void* /*POINTER*/ bytes, int byteCount, void* /*POINTER*/ chars, int charCount) {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("GetChars", 4);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this](bytes, byteCount, chars, charCount);
+			}
+			/* @brief Orig Type: System.String */
+			template <typename T = BNM::Structures::Mono::String*> T GetString(BNM::Structures::Mono::Array<BNM::IL2CPP::Il2CppObject*>* bytes, int index, int count) {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("GetString", 3);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this](bytes, index, count);
+			}
+			/* @brief Orig Type: System.Text.Decoder */
+			template <typename T = BNM::IL2CPP::Il2CppObject*> T GetDecoder() {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("GetDecoder", 0);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this]();
+			}
+			/* @brief Orig Type: System.Text.Encoder */
+			template <typename T = BNM::IL2CPP::Il2CppObject*> T GetEncoder() {
+				static BNM::Method<T> __bnm__method__ = StaticClass().GetMethod("GetEncoder", 0);
+				return __bnm__method__[(BNM::IL2CPP::Il2CppObject*)this]();
+			}
+			
+		};
+	}
+}

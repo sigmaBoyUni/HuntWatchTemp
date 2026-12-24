@@ -1,0 +1,17 @@
+#pragma once
+#include <BNMIncludes.hpp>
+
+namespace OVR {
+	namespace OpenVR {
+		struct VRTextureWithPose_t
+		{
+			static BNM::Class StaticClass() {
+				return BNM::Class("OVR.OpenVR", "VRTextureWithPose_t", BNM::Image("Oculus.VR.dll"));
+			}
+			
+			BNM::IL2CPP::Il2CppObject* mDeviceToAbsoluteTracking;
+			
+			
+		};
+	}
+}

@@ -1,0 +1,146 @@
+#pragma once
+#include <BNMIncludes.hpp>
+
+namespace OVR {
+	namespace OpenVR {
+		struct InputOriginInfo_t
+		{
+			static BNM::Class StaticClass() {
+				return BNM::Class("OVR.OpenVR", "InputOriginInfo_t", BNM::Image("Oculus.VR.dll"));
+			}
+			
+			BNM::Types::ulong devicePath;
+			BNM::Types::uint trackedDeviceIndex;
+			BNM::Types::byte rchRenderModelComponentName0;
+			BNM::Types::byte rchRenderModelComponentName1;
+			BNM::Types::byte rchRenderModelComponentName2;
+			BNM::Types::byte rchRenderModelComponentName3;
+			BNM::Types::byte rchRenderModelComponentName4;
+			BNM::Types::byte rchRenderModelComponentName5;
+			BNM::Types::byte rchRenderModelComponentName6;
+			BNM::Types::byte rchRenderModelComponentName7;
+			BNM::Types::byte rchRenderModelComponentName8;
+			BNM::Types::byte rchRenderModelComponentName9;
+			BNM::Types::byte rchRenderModelComponentName10;
+			BNM::Types::byte rchRenderModelComponentName11;
+			BNM::Types::byte rchRenderModelComponentName12;
+			BNM::Types::byte rchRenderModelComponentName13;
+			BNM::Types::byte rchRenderModelComponentName14;
+			BNM::Types::byte rchRenderModelComponentName15;
+			BNM::Types::byte rchRenderModelComponentName16;
+			BNM::Types::byte rchRenderModelComponentName17;
+			BNM::Types::byte rchRenderModelComponentName18;
+			BNM::Types::byte rchRenderModelComponentName19;
+			BNM::Types::byte rchRenderModelComponentName20;
+			BNM::Types::byte rchRenderModelComponentName21;
+			BNM::Types::byte rchRenderModelComponentName22;
+			BNM::Types::byte rchRenderModelComponentName23;
+			BNM::Types::byte rchRenderModelComponentName24;
+			BNM::Types::byte rchRenderModelComponentName25;
+			BNM::Types::byte rchRenderModelComponentName26;
+			BNM::Types::byte rchRenderModelComponentName27;
+			BNM::Types::byte rchRenderModelComponentName28;
+			BNM::Types::byte rchRenderModelComponentName29;
+			BNM::Types::byte rchRenderModelComponentName30;
+			BNM::Types::byte rchRenderModelComponentName31;
+			BNM::Types::byte rchRenderModelComponentName32;
+			BNM::Types::byte rchRenderModelComponentName33;
+			BNM::Types::byte rchRenderModelComponentName34;
+			BNM::Types::byte rchRenderModelComponentName35;
+			BNM::Types::byte rchRenderModelComponentName36;
+			BNM::Types::byte rchRenderModelComponentName37;
+			BNM::Types::byte rchRenderModelComponentName38;
+			BNM::Types::byte rchRenderModelComponentName39;
+			BNM::Types::byte rchRenderModelComponentName40;
+			BNM::Types::byte rchRenderModelComponentName41;
+			BNM::Types::byte rchRenderModelComponentName42;
+			BNM::Types::byte rchRenderModelComponentName43;
+			BNM::Types::byte rchRenderModelComponentName44;
+			BNM::Types::byte rchRenderModelComponentName45;
+			BNM::Types::byte rchRenderModelComponentName46;
+			BNM::Types::byte rchRenderModelComponentName47;
+			BNM::Types::byte rchRenderModelComponentName48;
+			BNM::Types::byte rchRenderModelComponentName49;
+			BNM::Types::byte rchRenderModelComponentName50;
+			BNM::Types::byte rchRenderModelComponentName51;
+			BNM::Types::byte rchRenderModelComponentName52;
+			BNM::Types::byte rchRenderModelComponentName53;
+			BNM::Types::byte rchRenderModelComponentName54;
+			BNM::Types::byte rchRenderModelComponentName55;
+			BNM::Types::byte rchRenderModelComponentName56;
+			BNM::Types::byte rchRenderModelComponentName57;
+			BNM::Types::byte rchRenderModelComponentName58;
+			BNM::Types::byte rchRenderModelComponentName59;
+			BNM::Types::byte rchRenderModelComponentName60;
+			BNM::Types::byte rchRenderModelComponentName61;
+			BNM::Types::byte rchRenderModelComponentName62;
+			BNM::Types::byte rchRenderModelComponentName63;
+			BNM::Types::byte rchRenderModelComponentName64;
+			BNM::Types::byte rchRenderModelComponentName65;
+			BNM::Types::byte rchRenderModelComponentName66;
+			BNM::Types::byte rchRenderModelComponentName67;
+			BNM::Types::byte rchRenderModelComponentName68;
+			BNM::Types::byte rchRenderModelComponentName69;
+			BNM::Types::byte rchRenderModelComponentName70;
+			BNM::Types::byte rchRenderModelComponentName71;
+			BNM::Types::byte rchRenderModelComponentName72;
+			BNM::Types::byte rchRenderModelComponentName73;
+			BNM::Types::byte rchRenderModelComponentName74;
+			BNM::Types::byte rchRenderModelComponentName75;
+			BNM::Types::byte rchRenderModelComponentName76;
+			BNM::Types::byte rchRenderModelComponentName77;
+			BNM::Types::byte rchRenderModelComponentName78;
+			BNM::Types::byte rchRenderModelComponentName79;
+			BNM::Types::byte rchRenderModelComponentName80;
+			BNM::Types::byte rchRenderModelComponentName81;
+			BNM::Types::byte rchRenderModelComponentName82;
+			BNM::Types::byte rchRenderModelComponentName83;
+			BNM::Types::byte rchRenderModelComponentName84;
+			BNM::Types::byte rchRenderModelComponentName85;
+			BNM::Types::byte rchRenderModelComponentName86;
+			BNM::Types::byte rchRenderModelComponentName87;
+			BNM::Types::byte rchRenderModelComponentName88;
+			BNM::Types::byte rchRenderModelComponentName89;
+			BNM::Types::byte rchRenderModelComponentName90;
+			BNM::Types::byte rchRenderModelComponentName91;
+			BNM::Types::byte rchRenderModelComponentName92;
+			BNM::Types::byte rchRenderModelComponentName93;
+			BNM::Types::byte rchRenderModelComponentName94;
+			BNM::Types::byte rchRenderModelComponentName95;
+			BNM::Types::byte rchRenderModelComponentName96;
+			BNM::Types::byte rchRenderModelComponentName97;
+			BNM::Types::byte rchRenderModelComponentName98;
+			BNM::Types::byte rchRenderModelComponentName99;
+			BNM::Types::byte rchRenderModelComponentName100;
+			BNM::Types::byte rchRenderModelComponentName101;
+			BNM::Types::byte rchRenderModelComponentName102;
+			BNM::Types::byte rchRenderModelComponentName103;
+			BNM::Types::byte rchRenderModelComponentName104;
+			BNM::Types::byte rchRenderModelComponentName105;
+			BNM::Types::byte rchRenderModelComponentName106;
+			BNM::Types::byte rchRenderModelComponentName107;
+			BNM::Types::byte rchRenderModelComponentName108;
+			BNM::Types::byte rchRenderModelComponentName109;
+			BNM::Types::byte rchRenderModelComponentName110;
+			BNM::Types::byte rchRenderModelComponentName111;
+			BNM::Types::byte rchRenderModelComponentName112;
+			BNM::Types::byte rchRenderModelComponentName113;
+			BNM::Types::byte rchRenderModelComponentName114;
+			BNM::Types::byte rchRenderModelComponentName115;
+			BNM::Types::byte rchRenderModelComponentName116;
+			BNM::Types::byte rchRenderModelComponentName117;
+			BNM::Types::byte rchRenderModelComponentName118;
+			BNM::Types::byte rchRenderModelComponentName119;
+			BNM::Types::byte rchRenderModelComponentName120;
+			BNM::Types::byte rchRenderModelComponentName121;
+			BNM::Types::byte rchRenderModelComponentName122;
+			BNM::Types::byte rchRenderModelComponentName123;
+			BNM::Types::byte rchRenderModelComponentName124;
+			BNM::Types::byte rchRenderModelComponentName125;
+			BNM::Types::byte rchRenderModelComponentName126;
+			BNM::Types::byte rchRenderModelComponentName127;
+			
+			
+		};
+	}
+}
