@@ -19,7 +19,7 @@ static void draw(GlobalNamespace::GorillaHuntComputer* huntcom) {
     //btntext->SetText(label);
 }
 
-static void Watch::update() {
+void Watch::update() {
     if (!watchmenu) {
         auto gtinst = GlobalNamespace::GorillaTagger::get_Instance();
         auto offrig = (GlobalNamespace::VRRig*)gtinst->offlineVRRig();
