@@ -27,7 +27,6 @@ void Watch::update() {
         hcom->SetActive(true);
         watch = (GlobalNamespace::GorillaHuntComputer*)hcom->GetComponent(GlobalNamespace::GorillaHuntComputer::StaticClass());
         ((Behaviour*)watch)->SetEnabled(false);
-
         GameObject::Destroy((GameObject*)watch->leftHand());
         GameObject::Destroy((GameObject*)watch->face());
         GameObject::Destroy((GameObject*)watch->hat());
